@@ -4,14 +4,14 @@
 # Family: ipv4
 # Source: https://metowolf.github.io/iplist/data/cncity/340000.txt
 # Entries: 298
-# Tag: github-feed:安徽IPV4段:20261117024620
-# Generated at UTC: 2026-11-17T02:46:20.260206Z
+# Tag: github-feed:安徽IPV4段:20261124043703
+# Generated at UTC: 2026-11-24T04:37:03.450454Z
 # ==================================================
 
 :local listName "安徽IPV4段"
 :local tmpList "安徽IPV4段__tmp"
 :local oldList "安徽IPV4段__old"
-:local tag "github-feed:安徽IPV4段:20261117024620"
+:local tag "github-feed:安徽IPV4段:20261124043703"
 :local tagPrefix "github-feed:安徽IPV4段:"
 :local newCount 298
 

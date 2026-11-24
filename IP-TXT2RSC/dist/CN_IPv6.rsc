@@ -3,17 +3,17 @@
 # List: CN_IPv6
 # Family: ipv6
 # Source: https://ispip.clang.cn/all_cn_ipv6.txt
-# Entries: 1724
-# Tag: github-feed:CN_IPv6:20261117024620
-# Generated at UTC: 2026-11-17T02:46:20.260206Z
+# Entries: 1721
+# Tag: github-feed:CN_IPv6:20261124043703
+# Generated at UTC: 2026-11-24T04:37:03.450454Z
 # ==================================================
 
 :local listName "CN_IPv6"
 :local tmpList "CN_IPv6__tmp"
 :local oldList "CN_IPv6__old"
-:local tag "github-feed:CN_IPv6:20261117024620"
+:local tag "github-feed:CN_IPv6:20261124043703"
 :local tagPrefix "github-feed:CN_IPv6:"
-:local newCount 1724
+:local newCount 1721
 
 :log warning ("Address-List: 开始更新 " . $listName . "，共 " . $newCount . " 条")
 
@@ -86,7 +86,6 @@
 /ipv6 firewall address-list add list=$tmpList address="2400:89c0:3010::/44" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2400:89c0:6000::/48" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2400:89c0:6100::/48" comment=$tag
-/ipv6 firewall address-list add list=$tmpList address="2400:8fc0:571::/48" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2400:9020:f010::/46" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2400:9380:8001::/48" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2400:9380:8003::/48" comment=$tag
@@ -329,6 +328,7 @@
 /ipv6 firewall address-list add list=$tmpList address="2403:ffc0:1200::/39" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2404:bc0:1::/48" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2404:bc0:4000::/43" comment=$tag
+/ipv6 firewall address-list add list=$tmpList address="2404:bc0:4020::/44" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2404:bc0:4100::/43" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2404:bc0:4200::/43" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2404:bc0:4300::/44" comment=$tag
@@ -340,7 +340,7 @@
 /ipv6 firewall address-list add list=$tmpList address="2404:1c80::/32" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2404:2280:103::/48" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2404:2280:105::/48" comment=$tag
-/ipv6 firewall address-list add list=$tmpList address="2404:2280:106::/47" comment=$tag
+/ipv6 firewall address-list add list=$tmpList address="2404:2280:107::/48" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2404:2280:109::/48" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2404:2280:10a::/47" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2404:2280:10d::/48" comment=$tag
@@ -384,11 +384,12 @@
 /ipv6 firewall address-list add list=$tmpList address="2404:2280:198::/46" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2404:2280:19c::/47" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2404:2280:19e::/48" comment=$tag
-/ipv6 firewall address-list add list=$tmpList address="2404:2280:1a4::/46" comment=$tag
+/ipv6 firewall address-list add list=$tmpList address="2404:2280:1a4::/47" comment=$tag
+/ipv6 firewall address-list add list=$tmpList address="2404:2280:1a7::/48" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2404:2280:1a8::/47" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2404:2280:1b2::/48" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2404:2280:1b4::/46" comment=$tag
-/ipv6 firewall address-list add list=$tmpList address="2404:2280:1b8::/47" comment=$tag
+/ipv6 firewall address-list add list=$tmpList address="2404:2280:1b9::/48" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2404:2280:1ba::/48" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2404:2280:1bf::/48" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2404:2280:1c1::/48" comment=$tag
@@ -413,13 +414,15 @@
 /ipv6 firewall address-list add list=$tmpList address="2404:2280:202::/47" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2404:2280:205::/48" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2404:2280:206::/47" comment=$tag
-/ipv6 firewall address-list add list=$tmpList address="2404:2280:208::/46" comment=$tag
+/ipv6 firewall address-list add list=$tmpList address="2404:2280:208::/48" comment=$tag
+/ipv6 firewall address-list add list=$tmpList address="2404:2280:20a::/47" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2404:2280:20c::/47" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2404:2280:20e::/48" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2404:2280:210::/46" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2404:2280:214::/48" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2404:2280:216::/47" comment=$tag
-/ipv6 firewall address-list add list=$tmpList address="2404:2280:218::/46" comment=$tag
+/ipv6 firewall address-list add list=$tmpList address="2404:2280:218::/47" comment=$tag
+/ipv6 firewall address-list add list=$tmpList address="2404:2280:21b::/48" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2404:2280:21d::/48" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2404:2280:21e::/48" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2404:2280:221::/48" comment=$tag
@@ -438,8 +441,8 @@
 /ipv6 firewall address-list add list=$tmpList address="2404:2280:28c::/48" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2404:2280:291::/48" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2404:2280:292::/48" comment=$tag
-/ipv6 firewall address-list add list=$tmpList address="2404:2280:296::/47" comment=$tag
-/ipv6 firewall address-list add list=$tmpList address="2404:2280:298::/46" comment=$tag
+/ipv6 firewall address-list add list=$tmpList address="2404:2280:299::/48" comment=$tag
+/ipv6 firewall address-list add list=$tmpList address="2404:2280:29a::/47" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2404:2280:29c::/47" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2404:2280:2a0::/47" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2404:2280:2a3::/48" comment=$tag
@@ -590,6 +593,7 @@
 /ipv6 firewall address-list add list=$tmpList address="2406:840:c01::/48" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2406:840:c02::/48" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2406:840:c60::/48" comment=$tag
+/ipv6 firewall address-list add list=$tmpList address="2406:840:c68::/48" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2406:840:cb8::/48" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2406:840:cc2::/48" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2406:840:1001::/48" comment=$tag
@@ -615,6 +619,7 @@
 /ipv6 firewall address-list add list=$tmpList address="2406:840:9700::/40" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2406:840:9800::/45" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2406:840:9808::/48" comment=$tag
+/ipv6 firewall address-list add list=$tmpList address="2406:840:980c::/48" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2406:840:9810::/48" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2406:840:981a::/48" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2406:840:981c::/46" comment=$tag
@@ -657,7 +662,6 @@
 /ipv6 firewall address-list add list=$tmpList address="2406:840:f683::/48" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2406:840:f889::/48" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2406:840:fa01::/48" comment=$tag
-/ipv6 firewall address-list add list=$tmpList address="2406:840:fa40::/48" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2406:840:fa60::/44" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2406:840:fc10::/46" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2406:840:fc20::/46" comment=$tag
@@ -1447,13 +1451,12 @@
 /ipv6 firewall address-list add list=$tmpList address="240d:c000:f1e4::/47" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="240d:c000:f1ef::/48" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="240e::/20" comment=$tag
-/ipv6 firewall address-list add list=$tmpList address="2602:f2dc:9d::/48" comment=$tag
+/ipv6 firewall address-list add list=$tmpList address="2602:f32a:30::/44" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2602:f486:f0::/48" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2602:f919:a00::/39" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2602:f919:d00::/40" comment=$tag
-/ipv6 firewall address-list add list=$tmpList address="2602:f919:fee::/47" comment=$tag
-/ipv6 firewall address-list add list=$tmpList address="2602:f92a:1300::/47" comment=$tag
-/ipv6 firewall address-list add list=$tmpList address="2602:f92a:1303::/48" comment=$tag
+/ipv6 firewall address-list add list=$tmpList address="2602:f919:fee::/48" comment=$tag
+/ipv6 firewall address-list add list=$tmpList address="2602:f92a:1300::/46" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2602:f92a:1305::/48" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2602:f92a:1306::/48" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2602:f92a:1310::/48" comment=$tag
@@ -1470,8 +1473,8 @@
 /ipv6 firewall address-list add list=$tmpList address="2602:f9f6:400::/47" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2602:f9f6:402::/48" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2602:f9f6:450::/48" comment=$tag
+/ipv6 firewall address-list add list=$tmpList address="2602:fa02:36::/48" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2602:fa02:58::/48" comment=$tag
-/ipv6 firewall address-list add list=$tmpList address="2602:fa02:d00::/40" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2602:faa8:708::/47" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2602:faa8:70f::/48" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2602:fbda:600::/48" comment=$tag
@@ -1491,6 +1494,7 @@
 /ipv6 firewall address-list add list=$tmpList address="2605:9d80:9042::/48" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2605:9d80:9071::/48" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2605:9d80:9092::/48" comment=$tag
+/ipv6 firewall address-list add list=$tmpList address="2620:57:4004::/47" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a04:3e00::/29" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a04:f580:8010::/47" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a04:f580:8090::/48" comment=$tag
@@ -1514,25 +1518,23 @@
 /ipv6 firewall address-list add list=$tmpList address="2a04:f580:9280::/48" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a04:f580:9290::/48" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a05:1085::/32" comment=$tag
-/ipv6 firewall address-list add list=$tmpList address="2a05:1086::/31" comment=$tag
+/ipv6 firewall address-list add list=$tmpList address="2a05:1086::/33" comment=$tag
+/ipv6 firewall address-list add list=$tmpList address="2a05:1087::/32" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a05:35c1::/32" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a05:35c2::/31" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a06:1182::/31" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a06:1186::/31" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a06:35c5::/32" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a06:35c6::/31" comment=$tag
-/ipv6 firewall address-list add list=$tmpList address="2a06:3600:e000::/40" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a06:9801:2ba::/48" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a06:9801:f95::/48" comment=$tag
-/ipv6 firewall address-list add list=$tmpList address="2a06:9801:1300::/40" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a06:9801:15e3::/48" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a06:9f81:4600::/44" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a06:9f81:4630::/44" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a06:a005:260::/43" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a06:a005:280::/43" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a06:a005:2a0::/44" comment=$tag
-/ipv6 firewall address-list add list=$tmpList address="2a06:de07:f800::/38" comment=$tag
-/ipv6 firewall address-list add list=$tmpList address="2a07:e000:20::/44" comment=$tag
+/ipv6 firewall address-list add list=$tmpList address="2a06:de07:fa00::/39" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a09:17c4::/31" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a09:17c6::/32" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a09:3f00:4600::/39" comment=$tag
@@ -1541,9 +1543,8 @@
 /ipv6 firewall address-list add list=$tmpList address="2a0a:d680:8100::/47" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a0a:d681:e000::/40" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a0a:d682:d000::/36" comment=$tag
-/ipv6 firewall address-list add list=$tmpList address="2a0a:d682:e000::/35" comment=$tag
+/ipv6 firewall address-list add list=$tmpList address="2a0a:d682:f000::/36" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a0a:d685:1e0::/48" comment=$tag
-/ipv6 firewall address-list add list=$tmpList address="2a0a:d685:1fd::/48" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a0a:d685:1ff::/48" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a0a:d685:300::/40" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a0a:d687:f001::/48" comment=$tag
@@ -1558,12 +1559,12 @@
 /ipv6 firewall address-list add list=$tmpList address="2a0c:7884::/32" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a0c:b641:571::/48" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a0c:b641:573::/48" comment=$tag
-/ipv6 firewall address-list add list=$tmpList address="2a0c:e641::/32" comment=$tag
-/ipv6 firewall address-list add list=$tmpList address="2a0d:2681::/32" comment=$tag
+/ipv6 firewall address-list add list=$tmpList address="2a0c:e641:8000::/33" comment=$tag
+/ipv6 firewall address-list add list=$tmpList address="2a0d:2681::/33" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a0d:2901::/32" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a0d:88c4::/30" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a0d:c7c7:400::/38" comment=$tag
-/ipv6 firewall address-list add list=$tmpList address="2a0d:d941::/36" comment=$tag
+/ipv6 firewall address-list add list=$tmpList address="2a0d:d941:800::/37" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a0e:15c1::/32" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a0e:15c2::/31" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a0e:1a81::/32" comment=$tag
@@ -1571,7 +1572,7 @@
 /ipv6 firewall address-list add list=$tmpList address="2a0e:1a85::/32" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a0e:1a87::/32" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a0e:4001:3000::/40" comment=$tag
-/ipv6 firewall address-list add list=$tmpList address="2a0e:4001:9000::/36" comment=$tag
+/ipv6 firewall address-list add list=$tmpList address="2a0e:4001:9000::/37" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a0e:4005:ff10::/48" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a0e:4005:ff20::/48" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a0e:4005:ffd0::/48" comment=$tag
@@ -1589,6 +1590,7 @@
 /ipv6 firewall address-list add list=$tmpList address="2a0e:b107:740::/44" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a0e:b107:da0::/44" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a0e:b107:14a0::/44" comment=$tag
+/ipv6 firewall address-list add list=$tmpList address="2a0e:b107:1522::/48" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a0e:b107:2440::/44" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a0e:c780::/30" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a0e:f202::/31" comment=$tag
@@ -1621,11 +1623,11 @@
 /ipv6 firewall address-list add list=$tmpList address="2a0f:1cc5:1c20::/48" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a0f:1cc5:2000::/40" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a0f:1cc5:2550::/48" comment=$tag
-/ipv6 firewall address-list add list=$tmpList address="2a0f:1cc5:2600::/41" comment=$tag
-/ipv6 firewall address-list add list=$tmpList address="2a0f:1cc5:2680::/42" comment=$tag
+/ipv6 firewall address-list add list=$tmpList address="2a0f:1cc5:2600::/40" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a0f:1cc5:3203::/48" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a0f:1cc5:3210::/44" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a0f:1cc5:3222::/48" comment=$tag
+/ipv6 firewall address-list add list=$tmpList address="2a0f:1cc5:3500::/40" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a0f:1cc5:3700::/43" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a0f:1cc5:3720::/48" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a0f:1cc5:4508::/45" comment=$tag
@@ -1635,10 +1637,9 @@
 /ipv6 firewall address-list add list=$tmpList address="2a0f:1cc5:45ff::/48" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a0f:1cc5:4600::/39" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a0f:1cc5:49f0::/48" comment=$tag
-/ipv6 firewall address-list add list=$tmpList address="2a0f:1cc5:57fb::/48" comment=$tag
+/ipv6 firewall address-list add list=$tmpList address="2a0f:1cc5:57fa::/47" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a0f:1cc5:57fc::/47" comment=$tag
-/ipv6 firewall address-list add list=$tmpList address="2a0f:1cc5:57ff::/48" comment=$tag
-/ipv6 firewall address-list add list=$tmpList address="2a0f:1cc5:5801::/48" comment=$tag
+/ipv6 firewall address-list add list=$tmpList address="2a0f:1cc5:5800::/47" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a0f:1cc6:b112::/48" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a0f:1cc6:b130::/48" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a0f:1cc6:b210::/47" comment=$tag
@@ -1668,7 +1669,6 @@
 /ipv6 firewall address-list add list=$tmpList address="2a0f:6280:14a0::/44" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a0f:6280:7000::/38" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a0f:6280:7400::/39" comment=$tag
-/ipv6 firewall address-list add list=$tmpList address="2a0f:6280:7800::/39" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a0f:6284:4c00::/44" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a0f:6284:4c20::/44" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a0f:6284:4c30::/48" comment=$tag
@@ -1678,20 +1678,18 @@
 /ipv6 firewall address-list add list=$tmpList address="2a0f:6284:4ca0::/44" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a0f:6284:4cc0::/43" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a0f:7304::/30" comment=$tag
-/ipv6 firewall address-list add list=$tmpList address="2a0f:85c1:bfe::/48" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a0f:9400:6110::/48" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a0f:a704::/30" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a10:ccc0:cc1::/48" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a10:ccc0:cc2::/48" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a10:ccc0:ccc::/48" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a10:fa80:13::/48" comment=$tag
-/ipv6 firewall address-list add list=$tmpList address="2a10:fa81:d00::/40" comment=$tag
-/ipv6 firewall address-list add list=$tmpList address="2a10:fa86::/34" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a10:fa86:c000::/34" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a12:3fc6::/46" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a12:3fc6:4::/48" comment=$tag
-/ipv6 firewall address-list add list=$tmpList address="2a12:cb41:600::/44" comment=$tag
+/ipv6 firewall address-list add list=$tmpList address="2a12:cb41:1200::/44" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a12:cb41:1300::/44" comment=$tag
+/ipv6 firewall address-list add list=$tmpList address="2a12:cb41:13f0::/44" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a12:cb46:6000::/38" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a12:cb46:6400::/44" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a12:cb47:ffff::/48" comment=$tag
@@ -1706,7 +1704,7 @@
 /ipv6 firewall address-list add list=$tmpList address="2a13:b487:1200::/44" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a13:b487:1220::/43" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a13:e5c0:ee02::/48" comment=$tag
-/ipv6 firewall address-list add list=$tmpList address="2a14:5f00::/29" comment=$tag
+/ipv6 firewall address-list add list=$tmpList address="2a14:5f04::/30" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a14:67c1:b500::/40" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a14:67c2:520::/48" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a14:67c3:30::/44" comment=$tag
@@ -1720,9 +1718,9 @@
 /ipv6 firewall address-list add list=$tmpList address="2a14:7580:d41::/48" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a14:7580:d42::/47" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a14:7580:ff64::/48" comment=$tag
+/ipv6 firewall address-list add list=$tmpList address="2a14:7580:ffee::/48" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a14:7580:fff3::/48" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a14:7581:3810::/48" comment=$tag
-/ipv6 firewall address-list add list=$tmpList address="2a14:7581:5800::/40" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a14:7583:e900::/48" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a14:7583:efe7::/48" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a14:7583:f411::/48" comment=$tag
@@ -1744,7 +1742,6 @@
 /ipv6 firewall address-list add list=$tmpList address="2a14:7586:6110::/48" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a14:7586:6113::/48" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2a14:7586:6115::/48" comment=$tag
-/ipv6 firewall address-list add list=$tmpList address="2a14:7586:6300::/44" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2c0f:f7a8:8011::/48" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2c0f:f7a8:8050::/48" comment=$tag
 /ipv6 firewall address-list add list=$tmpList address="2c0f:f7a8:805f::/48" comment=$tag
