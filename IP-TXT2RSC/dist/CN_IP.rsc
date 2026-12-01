@@ -3,17 +3,17 @@
 # List: CN_IP
 # Family: ipv4
 # Source: https://metowolf.github.io/iplist/data/country/CN.txt
-# Entries: 5668
-# Tag: github-feed:CN_IP:20261124043703
-# Generated at UTC: 2026-11-24T04:37:03.450454Z
+# Entries: 5669
+# Tag: github-feed:CN_IP:20261201091505
+# Generated at UTC: 2026-12-01T09:15:05.230233Z
 # ==================================================
 
 :local listName "CN_IP"
 :local tmpList "CN_IP__tmp"
 :local oldList "CN_IP__old"
-:local tag "github-feed:CN_IP:20261124043703"
+:local tag "github-feed:CN_IP:20261201091505"
 :local tagPrefix "github-feed:CN_IP:"
-:local newCount 5668
+:local newCount 5669
 
 :log warning ("Address-List: 开始更新 " . $listName . "，共 " . $newCount . " 条")
 
@@ -2161,6 +2161,7 @@
 /ip firewall address-list add list=$tmpList address="103.222.200.0/21" comment=$tag
 /ip firewall address-list add list=$tmpList address="103.222.208.0/21" comment=$tag
 /ip firewall address-list add list=$tmpList address="103.222.244.0/22" comment=$tag
+/ip firewall address-list add list=$tmpList address="103.223.16.0/20" comment=$tag
 /ip firewall address-list add list=$tmpList address="103.223.132.0/22" comment=$tag
 /ip firewall address-list add list=$tmpList address="103.223.144.0/20" comment=$tag
 /ip firewall address-list add list=$tmpList address="103.223.160.0/20" comment=$tag

@@ -4,14 +4,14 @@
 # Family: ipv4
 # Source: https://metowolf.github.io/iplist/data/cncity/150000.txt
 # Entries: 376
-# Tag: github-feed:内蒙古IPV4段:20261124043703
-# Generated at UTC: 2026-11-24T04:37:03.450454Z
+# Tag: github-feed:内蒙古IPV4段:20261201091505
+# Generated at UTC: 2026-12-01T09:15:05.230233Z
 # ==================================================
 
 :local listName "内蒙古IPV4段"
 :local tmpList "内蒙古IPV4段__tmp"
 :local oldList "内蒙古IPV4段__old"
-:local tag "github-feed:内蒙古IPV4段:20261124043703"
+:local tag "github-feed:内蒙古IPV4段:20261201091505"
 :local tagPrefix "github-feed:内蒙古IPV4段:"
 :local newCount 376
 
