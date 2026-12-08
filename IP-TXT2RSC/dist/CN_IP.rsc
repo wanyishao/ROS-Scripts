@@ -4,14 +4,14 @@
 # Family: ipv4
 # Source: https://metowolf.github.io/iplist/data/country/CN.txt
 # Entries: 5669
-# Tag: github-feed:CN_IP:20261201091505
-# Generated at UTC: 2026-12-01T09:15:05.230233Z
+# Tag: github-feed:CN_IP:20261208063907
+# Generated at UTC: 2026-12-08T06:39:07.386255Z
 # ==================================================
 
 :local listName "CN_IP"
 :local tmpList "CN_IP__tmp"
 :local oldList "CN_IP__old"
-:local tag "github-feed:CN_IP:20261201091505"
+:local tag "github-feed:CN_IP:20261208063907"
 :local tagPrefix "github-feed:CN_IP:"
 :local newCount 5669
 
